@@ -1,0 +1,2 @@
+streamlit==1.37.1
+arcgis==2.3.0
